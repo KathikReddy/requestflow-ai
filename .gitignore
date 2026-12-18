@@ -39,3 +39,22 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+*-cookies.txt
+
+# Environment variables
+.env*
+!.env.example
+
+# Authentication session files
+*-cookies.txt
+cookies.txt
+
+# Test coverage
+/coverage/
+
+# Local development logs
+*.log
+
+# IDE and operating system files
+.DS_Store
+Thumbs.db
