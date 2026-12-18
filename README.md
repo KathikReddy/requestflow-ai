@@ -20,6 +20,15 @@ Create structured business requests from natural language and manage their compl
 
 ---
 
+
+## Live Demo
+
+- **Live Application:** [RequestFlow AI](https://requestflow-ai-eight.vercel.app/)
+- **Source Code:** [GitHub Repository](https://github.com/KathikReddy/requestflow-ai)
+
+Use the built-in Creator and Reviewer demo login options to explore the complete request approval workflow.
+
+
 ## Overview
 
 RequestFlow AI simplifies business request creation and approval by combining Gemini-powered structured extraction with a deterministic workflow engine.
